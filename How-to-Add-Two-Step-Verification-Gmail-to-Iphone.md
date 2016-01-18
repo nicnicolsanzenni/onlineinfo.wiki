@@ -18,7 +18,7 @@ How to add two step verification Gmail to iPhone
 ·         Enter your name, email address, and the password you generated in the previous step into the password field.
  
 
- If you are experiencing difficulties in adding two-step verification into your iPhone’s Gmail app than you can take assistance from <a hre =http://www.contacttechservice.com/gmail-customer-service> Gmail customer service </a>. Google provides an extensive support for the Gmail users with various support options including Chat, webmail and phone services. Google also offer self-help community pages where you can find detailed guidelines on every Gmail related issues.
+ If you are experiencing difficulties in adding two-step verification into your iPhone’s Gmail app than you can take assistance from <a href =http://www.contacttechservice.com/gmail-customer-service> Gmail customer service </a>. Google provides an extensive support for the Gmail users with various support options including Chat, webmail and phone services. Google also offer self-help community pages where you can find detailed guidelines on every Gmail related issues.
 
 If you want to contact support by email you can do so by using Google online contact support form available in Google support pages and you can expect a reply by next 24-48 hrs. If you want an immediate solution you can approach support either by chat or by phone services. The chat and phone lines are open 24x7x365 to serve the gmail users with best possible solution.
 
